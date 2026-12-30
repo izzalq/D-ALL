@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.DLALL" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F4F8FF</item>
+    </style>
+</resources>
